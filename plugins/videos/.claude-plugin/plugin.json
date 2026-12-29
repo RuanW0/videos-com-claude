@@ -1,0 +1,12 @@
+{
+  "name": "videos",
+  "displayName": "Vídeos com o Claude",
+  "version": "0.1.0",
+  "description": "Oito comandos para fazer um vídeo vertical de boneco falante no Claude Code: confere o computador, escreve o roteiro, cria o seu personagem, gera as falas com a sua voz, monta o vídeo em HTML, sincroniza a boca com o som, revisa e gera o arquivo final com o volume certo. Traz um projeto de exemplo pronto. Nada é postado: quem revisa e publica é você.",
+  "author": {
+    "name": "RuanW0"
+  },
+  "repository": "https://github.com/RuanW0/videos-com-claude",
+  "license": "LicenseRef-Uso-Gratuito-Sem-Revenda",
+  "keywords": ["video", "reels", "hyperframes", "roteiro", "legendas", "boca-sincronizada"]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "videos-com-claude",
+  "description": "Passo a passo para fazer vídeos verticais de boneco falante com o Claude Code: roteiro, personagem, vozes, montagem em HTML, boca no som, revisão e arquivo final. Gratuito. Você revisa cada etapa e é você quem posta.",
+  "owner": {
+    "name": "RuanW0"
+  },
+  "plugins": [
+    {
+      "name": "videos",
+      "source": "./plugins/videos",
+      "description": "Oito comandos para fazer um vídeo vertical de boneco falante: começar, roteiro, personagem, vozes, montar, boca, revisar e finalizar. Traz um projeto de exemplo pronto que roda sem gastar crédito.",
+      "category": "video",
+      "tags": [
+        "video",
+        "reels",
+        "hyperframes",
+        "roteiro",
+        "legendas"
+      ]
+    }
+  ]
+}
